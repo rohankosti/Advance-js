@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <p>
+    <h3>Types of opps Concept</h3>
+    <ol>
+        <li>Abstract</li>
+        <li>Inharitance</li>
+        <li>Encaptulation</li>
+        <li>Polymorphisam</li>
+    </ol>
+    </p>
+
+    <p> Encapsulation :- Data + Methods ko ek class me bundle karna. (property ko direct acsess nhi kr skte )
+        Property (data) ko direct access karne se rokna, aur methods ke through access karna.
+        Matlab access control (public / private / getter / setter).
+        Property ko methods se access kar sakte ho (e.g. getBalance()).
+        Data hide hota hai, but method ke through access possible hai.
+        Focus → Data (properties) ko protect karna.
+        Private property ko direct access ❌,
+        ✅ Sirf methods (getters/setters) ke through access karna hota hai.
+
+        class BankAccount {
+        #balance = 0; // private property
+
+        deposit(amount) {
+        this.#balance += amount;
+        }
+
+        getBalance() {
+        return this.#balance;
+        }
+        }
+
+        let acc = new BankAccount();
+        acc.deposit(1000);
+        console.log(acc.getBalance()); // ✅ 1000
+        // console.log(acc.#balance); ❌ Error (direct access not allowed)
+    </p>
+    <p>Abstract:- Private methods (#method) ko direct access hi nahi kar sakte.(method (function ) ko direct acsess nhi
+        kr skte)
+        Sirf public method ke through indirectly kaam hota hai.
+        Focus → Methods ke andar ke implementation ko hide karna.
+        Private method ko direct access ❌,
+        ✅ Sirf public method ke through indirectly call hota hai.
+
+        class Car {
+        start() {
+        this.#checkFuel();
+        this.#engineStart();
+        console.log("Car is running 🚗");
+        }
+
+        #checkFuel() {
+        console.log("Fuel checked ✅");
+        }
+
+        #engineStart() {
+        console.log("Engine started 🔑");
+        }
+        }
+
+        let c = new Car();
+        c.start(); // ✅ Accessible
+        // c.#checkFuel(); ❌ Error (abstraction hide ho gaya)
+    </p>
+    <p>Polymorphisam:- Compile-time (Method Overloading) – Same method name but different parameters.
+        ❌ JavaScript me officially method overloading supported nahi hai, lekin arguments handle karke achieve kar sakte
+        ho.
+        Run-time (Method Overriding) – Child class me parent ke method ko redefine karna. ✅ Ye JS me directly possible
+        hai.</p>
+    <p>Inharitance:- Parent class ki method child class acsess kr ske usko inharitance
+    <h3>Types Of Inharitance</h3>
+    <ol>
+        
+     <li>Single:- one parent one child</li>
+     <li>Multilevel:one parent-> inharit child child inhatir-> another child </li>
+     <li>Multiple:-multiple parent -> one child(class parent , class parent2 , class parent3 inharit both parent class)</li>
+     <li>Hierarchical:- one parent -> multiple child</li>
+     <li>Hybride :- Multilevel and Hierarchical mixing </li>
+        
+    </ol>
+    </p>
+</body>
+
+</html>

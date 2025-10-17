@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Event</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+            color: #222;
+        }
+
+        .form-container {
+            background: #fff;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            width: 350px;
+        }
+
+        .form-container h3 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #444;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        input[type="text"],
+        select {
+            width: 100%;
+            padding: 8px 10px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 14px;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        input[type="text"]:focus,
+        select:focus {
+            border-color: #007bff;
+            box-shadow: 0 0 6px rgba(0, 123, 255, 0.3);
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 10px;
+            background: #007bff;
+            border: none;
+            border-radius: 6px;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .submit-btn:hover {
+            background: #0056b3;
+        }
+
+        .div {
+            background: #fff;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            margin-top: 50px;
+            width: 350px;
+            height: 50px;
+            text-align: center;
+            color: #222;
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Form Event In Java Script</h2>
+
+    <div class="form-container">
+        <h3>Registration Form</h3>
+        <form method="get">
+
+            <div class="form-group">
+                <label for="fname">First Name</label>
+                <input id="fname" class="first" type="text" name="First_Name" placeholder="Enter Your First Name">
+            </div>
+
+            <div class="form-group">
+                <label for="lname">Last Name</label>
+                <input id="lname" class="last" type="text" name="Last_Name" placeholder="Enter Your Last Name">
+            </div>
+
+            <div class="form-group">
+                <label for="state">State</label>
+                <select class="state" id="state" name="State">
+                    <option value="none">Select State</option>
+                    <option value="Gujarat">Gujarat</option>
+                    <option value="Delhi">Delhi</option>
+                    <option value="M.P">M.P</option>
+                    <option value="Mumbai">Mumbai</option>
+                    <option value="Rajasthan">Rajasthan</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="city">City</label>
+                <select class="city" id="city" name="City">
+                    <option value="none">Select City</option>
+                    <option value="Ahmedabad">Ahmedabad</option>
+                    <option value="Delhi">Delhi</option>
+                    <option value="Agra">Agra</option>
+                    <option value="Pune">Pune</option>
+                    <option value="Udaipur">Udaipur</option>
+                </select>
+            </div>
+
+            <input type="submit" class="submit-btn" value="Submit">
+        </form>
+    </div>
+
+    <div class="div">
+        <p class="detail"></p>
+    </div>
+
+    <script>
+        let form = document.querySelector("form");
+        let fname = document.querySelector("#fname");
+        let lname = document.querySelector("#lname");
+
+
+        // fname.addEventListener("focus", (e) => {
+        //     console.log("Focus Method Start");
+        //     console.log(fname.value);
+        // });
+        // fname.addEventListener("blur", (e) => {
+        //     console.log("Blur Method Start");
+        //     console.log(lname.value);
+        // });
+        // let state = document.querySelector("#state");
+        // let city = document.querySelector("#city");
+
+        //    console.log(city.value);
+        //    console.log(city.value);
+
+
+
+        form.addEventListener("submit", (e) => {
+          
+            if (fname.value=='' || lname.value =='' || state.value == "none" || city.value == "none") {
+                alert("Form Can Not Submit ");
+            }
+            
+        });
+        
+        state.addEventListener("change", (e) => {
+            console.log("change activated");
+            console.log(state.value);
+            e.preventDefault();
+            
+            if (state.value == "Gujarat") {
+                city.value = "Ahmedabad";
+            }
+            else if (state.value == "Delhi") {
+                city.value = "Delhi";
+            }
+            else if (state.value == "M.P") {
+                city.value = "Agra";
+            }
+            else if (state.value == "Mumbai") {
+                city.value = "Pune";
+            }
+            else if (state.value == "Rajasthan") {
+                city.value = "Udaipur";
+            }
+            let detail = document.querySelector(".detail");
+            console.log(detail);
+            
+            detail.innerHTML = `<p>Your Name is <b>${fname.value}</b> Your Surname is <b>${lname.value}</b> 
+                             State is <b>${state.value}</b> City is <b>${city.value}</b> </p>`; 
+        });
+        
+        
+
+
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <!-- inside create a function then function overwrite object value -->
+
+    <!-- object and prototye like inharitance Student is parent prototype is child   -->
+
+    <script>
+
+        let student = {
+            Name: "Aasish",
+            Age: 20,
+            Education: "B.COM",
+            // for (const key in student) {
+            //     console.log(student[key]);
+            // }
+
+            // left object property and this keyword also student(Object)
+            Detail(name, age, education) { //right side function parameter 
+                this.Name = name
+                this.Age = age
+                this.Education = education
+
+                // console.log(`Name=${student.Name}Age=${student.Age}Education=${student.Education}`);
+
+            }
+        }
+
+
+        const New_Stu = {
+            Name: "Rohan",
+            Age: 21,
+            Education: "BCA",
+
+        }
+        New_Stu.__proto__ = student; // create a prototype new student also use of student object like inharitance 
+
+
+
+        student.Detail("Vansh", 22, "Diploma"); //override(update value) value 
+        console.log(student);
+        // console.log(student.Education);
+        // console.log(typeof (student));
+
+        New_Stu.Detail("Devang", 18, "IIT");
+        console.log(New_Stu);
+
+    </script>
+</body>
+
+</html>

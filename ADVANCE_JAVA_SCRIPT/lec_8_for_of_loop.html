@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Document</title>
+</head>
+
+<body>
+
+      <script>
+
+            // for of loop :- 
+            // The for...of loop in JavaScript provides a concise and readable way to iterate over the values of iterable objects. Introduced in ECMAScript 6 (ES6), it simplifies the process of accessing individual elements within data structures like arrays, strings, Maps, Sets, and NodeLists.
+
+            // for (const ele of Array) 
+            // {   // print array value
+            //     console.log(ele); //js array like object 
+            // }
+
+            //Note:- Direct value deta hai (index nahi deta).
+            // Agar index chahiye to entries() ka use karna padega.
+            // Rule: of ke baad hamesha iterable variable ka naam likhna padega (jaise tumne citylist likha).
+
+            let citylist = ["Gujrat", "Delhi", "Jamnagar", "Rajkot", "Surat"];
+            for (const element of citylist) {
+                  document.write(element, " ,");
+            }
+      </script>
+</body>
+
+</html>

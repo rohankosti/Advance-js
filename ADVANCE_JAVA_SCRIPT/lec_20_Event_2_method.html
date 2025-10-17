@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h3>Events In Java Script</h3>
+
+    <div>Box 1</div>
+
+
+    <div>Box 2</div>
+    <button onclick="func2()">Click me</button>
+    <button onclick="func1()">Click</button>
+
+
+    <script>
+
+        function func1() {
+            let event = document.querySelectorAll("div");
+            console.log(event);
+
+            event.forEach((e) => {
+                //  console.log(e);
+                e.style.backgroundColor = "red";
+                e.style.color = "white";
+                e.style.width = "200px";
+                e.style.height = "200px";
+                e.style.border = "3px solid black";
+                e.style.margin = "5px";
+                
+
+            });
+        }
+
+
+        function func2() {
+            let new_event = document.querySelector("div");
+            console.log(new_event);
+            // console.dir(new_event);
+
+              new_event.style.cssText ="background-color:red; color:white; padding:10px;";    
+            
+            // new_event.style.textAlign = "center";
+            // new_event.style.fontSize = "20px";
+            // new_event.style.backgroundColor = "red";
+            // new_event.style.color = "white";
+            // new_event.style.width = "200px";
+            // new_event.style.height = "200px";
+            // new_event.style.border = "3px solid black";
+            // new_event.style.margin = "5px";
+
+        }
+
+
+
+    </script>
+</body>
+
+</html>

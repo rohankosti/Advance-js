@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2>Array Methods In Advance Java Script</h2>
+
+    <script>
+        let Colors = ["red", "blue", "pink", "black", "white", "green", "yellow", "marun"];
+
+        Colors.forEach((ele, index) => {
+            console.log("Origonal Array " + index, ele);
+
+        });
+
+        //Each Array Method Are Return A New Array And They Are Not Change The Origonal Array Element 
+
+
+        let pusarr = Colors.push("purple");  //Kaam: Array ke end me ek ya zyada element add karta hai
+        Colors.forEach((ele, index) => {     //Return: Array ka new length (index nahi!).
+            //  console.log(ele,index);  
+            });
+            // console.log("push",pusarr); 
+            // console.log(Colors); 
+
+        let poparr = Colors.pop();   //Kaam: Array ke last element ko remove karta hai.
+        // console.log(poparr);     //Return: Wo element jo remove hua.
+        //   console.log(Colors); 
+
+        let unsifarr = Colors.unshift("silver");  //Kaam: Array ke start me ek ya zyada element add karta hai.
+        console.log("Unsifht",unsifarr);      //Return: Array ka new length. 
+        // console.log("Unshift", Colors);
+              
+
+        let sifarr = Colors.shift();  //Kaam: Array ke first element ko remove karta hai.
+        // console.log(sifarr);        //Return: Wo element jo remove hua.
+        //  console.log(Colors); 
+
+        let New_Colors = ["Silver", "Magenta", "Orange", "Grey"];
+
+        New_Array = Colors.concat(New_Colors);  // Merge 2 Array 
+        // console.log("  New_Array:-", New_Array);
+
+        let joinarr = New_Array.join(" , ");  //Add In , - :- =    Array In List
+        // console.log(joinarr);
+
+        // let sliarry = New_Array.slice(0, 4);  // Print Array Value 0 to 4 
+        //  console.log(sliarry);
+
+
+        // let splarry = New_Array.splice(0,4,"red"); // Print Array Value 0 to 4  but print take 3 element
+        // console.log(splarry);
+        //  console.log("  New_Array:-",New_Array);
+
+        // let indearray = New_Array.indexOf("Silver", 5); // forword side running 
+        // console.log(indearray);
+
+        // let lastindarr = New_Array.lastIndexOf("Silver", 7); // beckside running
+        // console.log(lastindarr);
+
+
+
+
+
+
+
+
+
+
+    </script>
+</body>
+
+</html>

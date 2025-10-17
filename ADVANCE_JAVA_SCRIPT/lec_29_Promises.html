@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Promises In Java Script </h1>
+
+    <div style="width: 90%; background-color: oldlace; margin: auto;text-align: justify; padding: 15px;">
+        <h2>📖 Definition </h2>
+        <p> 👉 A Promise ek JavaScript object hai jo future me complete hone wale asynchronous task ko represent karta
+            hai.
+            Ye batata hai ki operation:</p>
+        <p>Normal JS me asynchronous kaam (setTimeout, API call, database request) ke liye callback functions use hote
+            the.
+            Lekin callback ke andar callback likhne se callback hell ban jata tha.
+            👉 Promise ek clean aur readable solution hai async tasks ke liye.</p>
+
+        <p>👉 Promise ke andar ek hi baar resolve ya reject call hoga.
+            Jaise hi resolve() call ho gaya, uske baad ka reject() kabhi execute hi nahi hoga.
+            Isiliye catch() run nahi kar rha.</p>
+        <ol>
+            <h3>Promise ke 3 states hote hain:</h3>
+            <li> Pending → Initial state (jab tak resolve/reject nahi hota).</li>
+            <li> Fulfilled (Resolved) → Operation successfully complete hua.</li>
+            <li> Rejected → Operation fail ho gaya.</li>
+        </ol>
+
+        <h3>🔹 Important Parts of Promise</h3>
+        <p>1. resolve
+            Jab kaam sahi se complete ho jaye tab use karte hain.
+            Ye value ko return karta hai jo .then() me milti hai.</p>
+
+        <p>👉
+            1. resolve & reject
+            Ye methods (functions) hote hain jo Promise ke constructor ke andar JS engine deta hai.
+            resolve(value) → Promise ko success state me le jata hai.
+            reject(error) → Promise ko fail state me le jata hai.
+        </p>
+
+        <p>2. reject
+            Jab kaam me error/failure ho jaye tab use karte hain.
+            Ye value ko return karta hai jo .catch() me milti hai.</p>
+
+        <p>3. then()
+            Jab resolve call hota hai to .then() wala part execute hota hai.
+            Isme success ka result milta hai.</p>
+
+        <p>👉 then & catch
+            Ye Promise object ka method hai.
+            Jab resolve() call hota hai to .then() execute hota hai.
+            .then() me aapko wo value milti hai jo resolve() ne bheji thi.
+        </p>
+
+        <p>4. catch()
+            Jab reject call hota hai ya koi error aata hai to .catch() execute hota hai.
+            Isme error ka result milta hai.</p>
+
+    </div>
+    <script>
+
+        //Simple Promise Example
+
+        //    let promise = new Promise((resolve,reject)=>{
+        //            console.log("Promise Given");
+        //            resolve("Sucsessfull");
+        //    });
+        //    console.log(promise);
+
+
+        //Simple Promise Example with settime out
+
+        // function Get_Data(data) {
+
+        //     return new Promise((resolve, reject) => {
+        //         setTimeout(() => {
+        //             console.log(data);
+        //             if (data) {
+
+        //                 resolve("Sucessfully Data Recived");
+        //             }
+        //             else {
+
+        //                 reject("Data Can not Recived");
+        //             }
+        //         }, 3000);
+        //     });
+        // };
+
+        // let promise= Get_Data("Rohan_Koshti")
+        //     promise.then((result) => {
+        //         console.log(result);
+        //     })
+        //     promise.catch((eror) => {
+        //         console.log(eror);
+        //     }); 
+
+
+        //Multiple Promise Call
+
+        // function Bank_Acount(Aco_no, Aco_amount) {
+        //     return new Promise((resolve, reject) => {
+
+        //         setTimeout(() => {
+        //             console.log(Aco_no, Aco_amount);
+
+        //             if (Aco_no && Aco_amount) {
+
+        //                 resolve("Sucessfully Detail Recived");
+        //             }
+        //             else {
+
+        //                 reject("Dteail Can't Recive");
+        //             }
+
+        //         }, 4000);
+        //     })
+        // }
+
+        // function Bank_Acount2(Aco_name, Aco_no, Aco_amount) {
+        //     return new Promise((resolve, reject) => {
+
+        //         setTimeout(() => {
+
+        //             console.log(Aco_name, Aco_no, Aco_amount);
+
+        //             if (Aco_name && Aco_no && Aco_amount) {
+        //                 resolve("Sucsesfully Data Recived");
+        //             }
+        //             else {
+        //                 reject("Data Can't Recived");
+        //             }
+        //         }, 4000);
+        //     })
+        // }
+
+        // console.log("Firsht Bank Account Detail");
+        // Bank_Acount()
+        //     .then((result) => {
+        //         console.log(result);
+        //     })
+        //     .catch((eror) => {
+        //         console.log(eror);
+
+        //         console.log("Second Bank Account Detail");
+        //         Bank_Acount2("Asish_Badhoriya", 221120, 20.000)
+        //             .then((result) => {
+        //                 console.log(result);
+        //             })
+        //             .catch((eror) => {
+        //                 console.log(eror);
+
+        //             })
+        //     });
+
+
+        // Promise Chaining 
+
+        function Bank_Acount(data) {
+            return new Promise((res, rej) => {
+                setTimeout(() => {
+                    console.log(data);
+                    if (data) {
+                        res("Data Confirm");
+                    }
+                    else {
+                        rej("Data Can't recive");
+                    }
+                }, 3000);
+            });
+        };
+
+         console.log("User Detail:- ");
+         
+        Bank_Acount("Rohan_Koshti")
+            .then((res) => {
+                // console.log(res);
+                return Bank_Acount(112011);
+            })
+            .then((res) => {
+                // console.log(eror);
+                return Bank_Acount("50,000");
+            })
+            .then((res) => {
+                console.log(res);
+            });
+            
+    </script>
+</body>
+</html>

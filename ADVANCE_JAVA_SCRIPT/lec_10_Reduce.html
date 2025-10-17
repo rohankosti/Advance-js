@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2>lec_10_Reduce.html</h2>
+
+    <!-- 
+// Reduce Method reduce() array ke saare elements ko ek hi value me convert karta hai. 
+// Parameter	Description
+// accumulator	Holds the running total/result
+// currentValue	Current item being processed in the array
+// initialValue	(Optional) The initial value of the accumulator
+// accumulator = 0 -> currentValue = 1 = accumulator = accumulator + currentValue; // 1
+// accumulator = 1 -> currentValue = 2 = accumulator = accumulator + currentValue; // 3
+// accumulator = 3 -> currentValue = 3 = accumulator = accumulator + currentValue; // 6
+
+// let sum = arr.reduce((accumulator,currentValue)=>{
+    //     return accumulator + currentValue;
+    // });
+    // console.log(sum); 
+    -->
+
+    <script>
+    //1.)
+        let Number = [1, 2, 3, 4, 5];
+
+        let New_num = Number.reduce((accumulator, currentValue) => {
+            //   console.log(accumulator,currentValue);
+            return accumulator +currentValue;
+          
+
+        });
+        console.log("Sum of 5 Number",New_num);
+    //2.) 
+    let Factorial = Number.reduce((acc, curval) => {
+        // console.log(acc,curval);
+        return acc * curval;
+        
+        
+    })
+    console.log("Factorial of 5 Number",Factorial);
+    let avg = Factorial/5;
+        console.log("Avg",avg);
+        
+        
+    //3.)   
+        let Fruits = ["apple", "banana", "kiwi", "pineapple", "fig"];
+
+           let New_Fruits = Fruits.reduce((acc,curval)=>{
+                // console.log(acc,curval);
+                return acc + "-" + curval;
+                
+           })
+                console.log("Fruits:-",New_Fruits);
+                
+
+    </script>
+</body>
+
+</html>

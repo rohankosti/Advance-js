@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #6a11cb, #2575fc);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .login-box {
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+      width: 320px;
+    }
+
+    .login-box h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    label {
+      display: block;
+      text-align: left;
+      margin-bottom: 5px;
+      font-size: 14px;
+      color: #333;
+      font-weight: bold;
+    }
+
+    .login-box input {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      outline: none;
+      font-size: 14px;
+    }
+
+    .login-box input:focus {
+      border-color: #2575fc;
+      box-shadow: 0px 0px 5px #2575fc;
+    }
+
+    .login-box button {
+      width: 100%;
+      padding: 12px;
+      background: #2575fc;
+      border: none;
+      color: white;
+      font-size: 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .login-box button:hover {
+      background: #1b5ed9;
+    }
+
+    .error {
+      color: red;
+      font-size: 15px;
+      margin-top: -10px;
+      margin-bottom: 10px;
+      font-family: 'Times New Roman', Times, serif;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="login-box">
+    <h2>Login</h2>
+    <form id="loginform">
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="Enter Email">
+      <div id="userError" class="error"></div>
+
+      <label for="password">Password</label>
+      <input type="password" id="password" placeholder="Enter Password">
+      <div id="passError" class="error"></div>
+
+      <button type="submit">Login</button>
+    </form>
+  </div>
+
+  <script>
+
+    let email = document.querySelector("#email");
+    let password = document.querySelector("#password");
+    let loginform = document.querySelector("#loginform");
+    let error = document.querySelector("#userError");
+    let passError = document.querySelector("#passError");
+    console.log(error);
+    
+    //  console.log(email.value);
+    //  console.log(password.value);
+    //  console.log(loginform);
+
+
+
+    let local_email = localStorage.getItem("email");
+    let local_password = localStorage.getItem("password");
+
+    loginform.addEventListener("submit", (e) => {
+
+      e.preventDefault();
+      if (email.value == "") {
+         error.innerText="Enter Your Email";
+         email.focus();
+        }
+        
+        else if (password.value == "") {
+        passError.innerText="Enter Your Password";
+        password.focus();
+        
+      }
+      else if (email.value != local_email) {
+        error.innerText="Email Does Not Match Your Register Email";
+        email.focus();
+        
+      }
+      else if (password.value != local_password) {
+        passError.innerText="Password Does Not Match Your Register Password";
+        password.focus();
+        
+      }
+
+      else {
+        setTimeout(() => {
+          window.location.href = "lec_24_Dashboard.html"
+          
+        },3000);
+         
+      }
+
+    });
+
+  </script>
+
+</body>
+
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <p>
+        🔹 1. Closure (clouser)
+
+        Definition:
+        Closure ka matlab hai → ek inner function apne parent function ke variables ko yaad rakhta hai aur use kar sakta
+        hai, chahe parent function execute ho chuka ho.
+
+        coluser function ke andar function hota hai
+
+        👉 Matlab, function ke andar ek aur function bana ho aur wo parent ke variables ko access kare = closure.
+        function outer() {
+        let counter = 0;
+
+        function inner() {
+        counter++;
+        return counter;
+        }
+
+        return inner; // return kar diya inner function ko
+        }
+
+        let count = outer();
+
+        console.log(count()); // 1
+        console.log(count()); // 2
+        console.log(count()); // 3
+
+    </p>
+
+    <p>
+        Definition:
+        Rest parameter ka use tab hota hai jab hume function me unlimited arguments lena ho, bina fix parameters declare
+        kiye.
+        ... lagake likha jata hai.
+        function sum(...numbers) {
+        let total = 0;
+        for (let n of numbers) {
+        total += n;
+        }
+        return total;
+        }
+
+        console.log(sum(10, 20)); // 30
+        console.log(sum(10, 20, 30)); // 60
+        console.log(sum(1,2,3,4,5,6)); // 21
+
+    </p>
+
+    <p>
+        🔹 Rest vs Spread
+
+        Rest (...rest) → multiple values ko collect karke ek array banata hai.
+
+        Spread (...spread) → ek array/object ko phaila deta hai multiple values me.
+
+        🔹 Spread Operator (...)
+
+        Definition:
+        Spread ka use hota hai array ya object ko unpack (phailane) ke liye.
+        let arr1 = [1, 2, 3];
+        let arr2 = [4, 5, 6];
+
+        let merged = [...arr1, ...arr2];
+        console.log(merged); // [1, 2, 3, 4, 5, 6]
+
+        2.example
+        let user = { name: "Rohan", age: 21 };
+        let details = { city: "Ahmedabad", country: "India" };
+
+        let mergedUser = { ...user, ...details };
+        console.log(mergedUser);
+        // { name: "Rohan", age: 21, city: "Ahmedabad", country: "India" }
+
+
+        3. example
+
+        function add(a, b, c) {
+        return a + b + c;
+        }
+
+        let numbers = [10, 20, 30];
+
+        console.log(add(...numbers)); // 60
+
+
+    </p>
+</body>
+
+</html>

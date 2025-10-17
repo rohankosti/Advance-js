@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .div {
+            width: 300px;
+            height: 300px;
+            background-color: rgb(16, 148, 192);
+            border: 2px solid rgb(34, 212, 60);
+            /* margin: 5px; */
+            margin: 5px;
+        }
+        .div img{
+            width: 90%;
+            height: 90%;
+            display: block;
+            padding: 5px 5px 5px 5px;
+        }
+        </style>
+</head>
+
+<body>
+
+    <h3>Set And Get Property In Java Script</h3>
+
+    <div class="div">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aperiam, labore.</div>
+    <div class="div"> Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aperiam, labore.</div>
+    <div class="div">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aperiam, labore.</div>
+    <div class="div">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aperiam, labore.</div>
+    <div><a href="https://www.google.com">Google</a></div>
+    <!-- <img src="C:\Users\kosht\OneDrive\Pictures\Git_Hub.jpeg" alt="git_hub" title="Git_Hub" srcset=""> -->
+    <script>
+
+        let get = document.querySelectorAll(".div");
+        //  console.log(get);
+
+        // get.forEach((e) => {
+        //     console.log(e);
+        //     e.innerHTML="<h4>Hello Java Script</h4>";
+
+
+        // });
+
+        // let new_get = document.getElementsByClassName("div");
+        //  console.log(new_get);
+
+        // for (const element of new_get) {
+        //      console.log(element);
+        //       element.innerText ="Hello World";
+
+        //     }
+
+
+        let go = document.querySelector("a");
+        // console.log(go);
+
+         go.getAttribute("href");
+         console.log(go);
+
+         go.setAttribute("href","https://www.youtube.com");
+         console.log(go);
+
+        console.log( go.innerText= "YouTube");      
+
+         
+         
+         
+         
+
+        let set_attr = document.querySelectorAll("div");
+        console.log(set_attr);
+
+        set_attr.forEach((e) => {
+            console.log(e);
+            e.setAttribute("class","div");
+            e.innerHTML ="<img src='Git_Hub.jpeg' alt='git_hub'>"; 
+
+        });
+
+
+
+
+    </script>
+</body>
+
+</html>

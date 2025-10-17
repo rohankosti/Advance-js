@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+      <script>
+
+       //1.) 
+        let num = [2,4,6,8,10];
+          
+        let newnum =num.map((e,index)=>{
+             console.log(index,e);
+
+               return e**2;
+             
+        })
+           console.log("newarray",newnum);
+           
+        //2.)
+         let Course =["HTML","CSS","JS","JQUERY"];
+         
+         let newcourse = Course.map((e,index)=>{
+            console.log(index,e);
+            
+                return "I Learned"+" "+e;
+         })
+             console.log(newcourse);
+             
+
+          // lec_10_Filter_Practice  Set
+          
+          let Fruits= ["apple", "banana", "kiwi", "pineapple", "fig"];
+            
+            let newfruits = Fruits.filter((e,index)=>{
+                console.log(index,e);
+                // return e.length >=5
+                  if (e.length >=5)
+                  {
+                     return e;
+                  }
+                  else
+                  {
+                    return "String Is Less Than 5";
+                    
+                  }
+
+            })
+
+               console.log("Filtred fruits",newfruits);
+               
+      </script>
+</body>
+</html>

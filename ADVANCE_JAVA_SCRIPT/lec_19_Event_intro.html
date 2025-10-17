@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .red {
+        width: 200px;
+        height: 200px;
+        background-color: red;
+        border: 2px solid black;
+    }
+
+    .body {
+        background-color: rgba(41, 40, 40, 0.785);
+        color: white;
+    }
+</style>
+
+<body>
+    <h1>lec_19_Event Intro </h1>
+
+    <!--
+        4 way to handle events in js
+        1.)Inline js
+        2.)Function Use
+        3.)Arrow Function
+        4.)AddEventListner
+
+
+In JavaScript, events are actions or occurrences that happen in the browser, 
+often as a result of user interactions or other processes. 
+They are a fundamental concept for creating dynamic and interactive web pages. 
+ 
+Mouse Events: click, dblclick, mouseover, mouseout, mousedown, mouseup, mousemove.
+Keyboard Events: keydown, keyup, keypress.
+Form Events: submit, change, focus, blur.
+        -->
+
+    <div class="box" onclick="document.querySelector('div').innerHTML='<h1>Hello Java Script</h1>'">Rohan</div>
+
+
+    <div class="div" onclick="func1()">Rohan_Koshti</div>
+
+
+    <div id="div"></div>
+
+    <button class="btn">Click me</button>
+
+    <script>
+
+
+        // function func1() {
+        //     let div= document.querySelector(".div");
+        //     div.classList.add("red");
+
+        //     console.log(div);
+        // }
+        let bo = document.querySelector("body");
+        console.log(bo);
+
+
+        let events = document.querySelector(".btn");
+        events.addEventListener("click", () => {
+            bo.classList.toggle("body");
+        });
+        console.log(events);
+
+
+    </script>
+</body>
+
+</html>

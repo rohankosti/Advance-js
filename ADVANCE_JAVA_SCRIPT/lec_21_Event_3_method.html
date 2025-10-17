@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <h3>Key Events In Java Script</h3>
+
+      <ul>
+        <li>keypress(Special keys (Shift, Ctrl, Arrow, Function keys)not detect)</li>
+        <li>keydown (all key (Ctrl, Shift, F1, Enter, Arrow keys etc.) detect)</li>
+        <li>keyup </li>
+      </ul>
+        
+       <label for="">Some Text</label>
+       <input  type="text" name="text" value="" placeholder="Enter Some Text">
+
+       <div></div>
+
+
+
+       <button>Click Me</button>
+
+       <script>
+ 
+
+          let key = document.querySelector("input");
+      let div = document.querySelector("div");
+        // //  console.log(key);
+        // //  console.dir(key);
+
+         key.onkeydown =(e)=>{
+            //  console.log(e);
+            console.log(e.key);
+            console.log(e.code);
+            console.log(e.keyCode);
+            div.innerHTML = key.value;
+            
+         };
+         
+
+        //  let body = document.querySelector("body");
+        // //  console.log(body);
+
+        // body.onkeydown=(e)=>{
+        //     console.log(e.key);
+        //     console.log(e.code);
+        //     console.log(e.keyCode);
+
+        //     if (e.keyCode==9) {
+        //         location.href ='dasboard.html';
+        //     }
+            
+        // }
+         
+          //  let btn=document.querySelector("button");
+          //  console.log(btn);
+
+          //  btn.addEventListener("click",(e)=>{
+          //   //  let div = document.querySelector("div");
+          //   div.innerHTML = "<a href='https://www.google.com' target='blank'>Google</a>";
+
+          //       div.style.backgroundColor ="yellow";
+          //       // div.style.height ="300px";
+          //       // div.style.width ="300px";
+
+          //  })
+           
+       </script>
+</body>
+</html>

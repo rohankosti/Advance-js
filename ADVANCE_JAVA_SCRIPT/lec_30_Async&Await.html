@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>async And Await In Java Script</h1>
+
+    <div style="background-color: aliceblue;text-align: justify;width: 95%; margin: auto; font-size: 18px; ">
+
+
+        <p>
+            🔹 async
+            async ek keyword hai jo function ke aage lagate hain.
+            Isse function hamesha Promise return karega.
+            Matlab, agar tum normal value return karoge tab bhi wo automatically ek resolved Promise ban jayegi.
+        </p>
+        <p>
+            Async ka use
+            Jab tumhe koi asynchronous kaam karna ho (jaise API se data laana, file read karna, database query karna).
+            async function se hamesha ek Promise milta hai jise then/catch ya await se handle kar sakte ho.
+        </p>
+
+        <p>Resolve ka result chahiye → await ko variable me store karna padega.</p>
+        <p>
+            🔹 await
+            await bhi ek keyword hai.
+            Ye sirf async function ke andar use hota hai.
+            Ye kisi Promise ke resolve hone ka wait karta hai aur phir uska result return karta hai.
+            Isse code ka flow synchronous jaisa lagta hai (line by line).
+        </p>
+        <p>
+            Await ka use
+            Jab tumhe ek Promise ka result chahiye bina .then() likhe.
+            Ye code ko readable banata hai, aur callback hell ya .then().then() wali complexity door karta hai.
+        </p>
+        <p>Reject ka result chahiye → catch block me handle karna padega.</p>
+        <p>
+            <b>👉 Simple line me:
+                async function banata hai jo hamesha Promise return karega, aur await use hota hai Promise ke result ka
+                wait karne ke liye.</b>
+        </p>
+    </div>
+
+    <script>
+
+
+        // Simple Example of async await---------------------------------------------------------
+
+        // function notification(t) {
+        //     return new Promise((res, rej) => {
+        //         setTimeout(() => {
+        //             console.log(t);
+        //             res("Sucessfull Data Recived");
+        //         });
+        //     }, 3000);
+        // };
+
+        // Promise example how diffr to async wait
+        //  notification("Rohan")
+        //  .then((result)=>{
+        //     console.log(result);
+        //  });
+
+        // async function get_notification() {
+        //     await notification("Hello");
+        // }
+        // get_notification();
+
+
+        // multiple async handle------------------------------------------------------
+
+        // function user1(no,name,amount) {
+        //      return new Promise((res,rej)=>{
+        //         setTimeout(() => {
+        //              console.log(no,name,amount);
+        //              res("Sucessfully Data recived");
+
+        //         }, 4000);
+        //      })
+        // }
+        // function user2(no,name,amount) {
+        //      return new Promise((res,rej)=>{
+        //         setTimeout(() => {
+        //              console.log(no,name,amount);
+        //              if(no && name && amount){
+
+        //                  res("Sucessfully Data recived");
+        //             }
+        //             else{
+        //                 rej("Data Can not Recived");
+        //              }
+
+        //         }, 4000);
+        //      })
+        // }
+
+        // async function getdata() {
+
+        //  try{
+
+        //      console.log("Waiting For User 1.......");
+        //     let res= await user1(112011,"Rohan_Koshti",5000);
+        //   console.log(res);
+        //      console.log("Waiting For User 2........");
+        //     let res1= await user2();  
+        //   console.log(res1);
+
+
+        //  }
+        //  catch(eror){
+        //     console.log(eror);
+
+        //  }
+        // }
+        // getdata();
+
+
+        function Bank_Acount(name, amount, code) {
+            return new Promise((resolve, reject) => {
+
+                setTimeout(() => {
+                    console.log(`Name is:- ${name} Amount is:- ${amount} Code is:- ${code}`);
+                    if (name && amount && code) {
+                        resolve("Data Recived")
+                    }
+                    else {
+                        reject("Data Can not recived")
+                    }
+                }, 3000);
+            })
+        }
+
+        // IIFE Function:- Imidiate Invoked Function  Expresion
+
+        (async function () {
+
+            try {
+
+                console.log("User1 Detail");
+                await Bank_Acount("Rohan", 5000, 1120011);
+
+
+                console.log("User2 Detail");
+               console.log(await Bank_Acount("Devang", 5000, 222121));
+                // console.log(reject);
+            }
+
+            catch (eror) {
+                console.log(eror);
+
+            }
+
+        })();
+
+
+    </script>
+</body>
+
+</html>

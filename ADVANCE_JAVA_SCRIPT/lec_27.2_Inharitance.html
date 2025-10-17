@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<h1>Inharitance In Java Script</h1>
+
+<body>
+
+    <!-- Inheritance in JavaScript is a mechanism where an object or class can acquire the properties and methods of another object or class. This allows for code reuse and the creation of hierarchical relationships between objects. -->
+    <!-- child parent ki property use kr skta hai pr parent child ki property use nhi kr skta  -->
+    <!-- jb hme child ki property  -->
+    <!-- class ke andar constructor ka kaam hota hai object banana aur initialize karna. -->
+    <script>
+
+        class Car {
+
+            constructor(name, model, company, price, engine) {
+                this.Name = name
+                this.Model = model
+                this.Company = company
+                this.Price = price
+                this.engine = engine
+            }
+
+            start() {
+                console.log("Car is Start");
+            }
+            stop() {
+                console.log("Car is Stop");
+            }
+        }
+        class Hyundai extends Car { //inharit car class to use all property and method of car class 
+            constructor(name, model, company, price, engine) {
+                super(name, model, company, price, engine)
+                this.Name = name
+                this.Model = model
+                this.Company = company
+                this.Price = price
+                this.Emgine = engine
+            }
+        }
+        class Marutisuzuki extends Car {
+            // constructor(name, model, company, price) {
+            //     super(name, model, company, price)
+            //     this.Name = name
+            //     this.Model = model
+            //     this.Company = company
+            //     this.Price = price
+            // }
+        }
+
+        //    ek empty object bn gya 
+        
+        let car = new Car("Fortuner", 2025, "Toyota", "50,000,00", "V4 Engine");
+        let hyundai = new Hyundai("Scorpio", 2022, "Mahindra", "13,00,000", "V8 Engine");
+        let marutisuzuki = new Marutisuzuki("Virtus", 2023, "WolkWagan", "11,00,000");
+        console.log(car);
+        console.log(hyundai);
+        console.log(marutisuzuki);
+        
+        // car.start();
+        // car.stop();
+        // hyundai.start();
+        // hyundai.stop();
+        
+            //     Car={
+            //     Car:"Fortuner",
+            //     Model: 2025,
+            //     Company: "Toyota",
+            //     Price: "50,00,000",
+            //     engine: "V8"
+            //     }
+
+    </script>
+</body>
+
+</html>

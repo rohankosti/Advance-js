@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Switch Case In Nested Condition</h1>
+
+    <script>
+         let sat=false;
+        let Day = prompt("Select In Any Number Of List(1 to 7)");
+        console.log(Day);
+
+        switch (Day) {
+            case "1":
+                console.log("This Is A Sunday ");
+                break;
+
+            case "2":
+                console.log("This Is A Monday");
+                break;
+
+            case "3":
+                console.log("This Is A Tuesday");
+                break;
+
+            case "4":
+                console.log("This Is A Wednesday");
+                break;
+
+            case "5":
+                console.log("This Is A Thurshday");
+                break;
+
+            case "6":
+                console.log("This Is A Friday");
+                break;
+
+            case "7":
+               console.log("This Is A Saturday");
+
+               sat=confirm("TODAY SATURDAY YOU ARE READY FOR GO CAMP HANUMAN");
+               switch(sat){
+                case true:
+                    console.log("LET'S READY FOR CAMP HANUMAN");
+                    break;
+                case false:
+                    // console.log(sat);
+                      console.log("JAY SHREE RAM");
+                      console.log("GO TO NEXT WEEK"); 
+                      break;
+                      }
+            break;
+            default:
+                console.log("Enter A Valid Number");
+                
+                console.log("End Of Program");
+                    
+
+        }
+
+
+
+
+    </script>
+</body>
+</html>

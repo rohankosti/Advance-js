@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://kit.fontawesome.com/4cdd077a78.js" crossorigin="anonymous"></script>
+</head>
+<style>
+    .div {
+        height: 200px;
+        width: 200px;
+        color: aliceblue;
+        background-color: rgb(80, 64, 202);
+        border: 2px solid black;
+        align-items: center;
+        text-align: center;
+    }
+
+    .remove {
+        height: 200px;
+        width: 200px;
+        color: aliceblue;
+        background-color: rgb(31, 191, 28);
+        border: 2px solid black;
+        align-items: center;
+        text-align: center;
+    }
+
+    h3,
+    h4 {
+        font-family: Georgia, 'Times New Roman', Times, serif;
+    }
+
+    button {
+        height: 52px;
+        width: 110px;
+        cursor: pointer;
+        background-color: #4a14e8d4;
+        text-align: center;
+        color: white;
+        font-size: 20px;
+        border: 2px solid black;
+        border-radius: 24px;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        box-shadow: 2px 4px 5px black;
+        /* box-shadow: 2px 4px 5px black; */
+    }
+</style>
+
+<body>
+    <h3>Event Listener Method In Java Script</h3>
+    <h4>use to Event Listner to handle multiple events like click , dblclick , mousemove </h4>
+
+    <!-- <div > This Is a Div Tag</div> -->
+    <button><i class="fa-solid fa-toggle-off fa-shake fa-2xl" style="color: #FFD43B;"></i></button>
+    <!-- <i class="fa-solid fa-toggle-off fa-shake fa-2xl" style="color: #FFD43B;"></i> -->
+
+    <script>
+
+        let body = document.querySelector("body");
+        let btn = document.querySelector("button");
+
+        // btn.addEventListener("click",(e)=>{
+
+        //     div.classList.add("div")
+
+        // });
+
+        // btn.addEventListener("mouseenter",(e)=>{
+
+        //     div.style.backgroundColor="green";
+        //     div.innerHTML="<h4>Mouse Enter </h4>";
+        // });
+
+        let mode = true;
+        btn.addEventListener("click", (e) => {
+
+            if (mode == true) {
+                body.style.backgroundColor = "black";
+                body.style.color = "white";
+                
+                mode = false;
+            }
+            else {
+                
+                body.style.backgroundColor = "white";
+                body.style.color = "black";
+                
+                mode = true;
+            }
+        });
+
+
+
+
+
+
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+
+        // note:-(getDay(), getDate(), getFullYear() आदि), वो Date object के अंदर होते हैं, सीधे JavaScript में global function के रूप में नहीं।
+        //new Date() लिखना ज़रूरी है, वरना आपके पास date methods चलाने के लिए कोई object ही नहीं होगा।
+
+        // 1.) get method
+        let date = new Date();
+        console.log(date);  //day month year date hour min sec
+
+
+        let day = date.getDay();
+        console.log("day", day);
+        console.log("month", date.getMonth());
+        console.log("date", date.getDate());
+        console.log("year", date.getFullYear());
+        console.log("hour", date.getHours());
+        console.log("min", date.getMinutes());
+        console.log("sec", date.getSeconds());
+
+        console.log(date.getTime());
+
+
+        //2.) set method 
+
+        // day method set nhi kri skta
+
+        date.setDate(30);
+        console.log("change date", date.getDate());
+
+        date.setFullYear(2024);
+        console.log("change year", date.getFullYear());
+
+        date.setMonth(11);
+        console.log("change month", date.getMonth());
+
+        date.setMinutes(24);
+        console.log("change min", date.getMinutes());
+
+        date.setSeconds(20);
+        console.log("change sec", date.getSeconds());
+
+        date.setHours(4);
+        console.log("change hours", date.getHours());
+
+        console.log(date);
+
+        //3.) string method
+
+        let str = date.toDateString();
+        console.log(str);
+
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </script>
+</body>
+
+</html>

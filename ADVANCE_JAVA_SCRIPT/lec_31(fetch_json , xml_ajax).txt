@@ -1,0 +1,94 @@
+
+
+<div style="background-color: white; text-align: justify; width: 95%; font-size: 18px;margin: auto;box-shadow: 1px -3px 5px black;padding: 10px;">
+    
+    <p>
+        🔹 1. Fetch API (JavaScript me)
+        
+        Kya hai?
+        fetch() ek modern JavaScript API hai jo browser me network request karne ke liye use hoti hai (jaise data
+        server se lena, bhejna).
+        
+        Kya karta hai?
+        Ye server ke sath request-response ka kaam karti hai (HTTP request).
+        
+        Kyu use hota hai?
+        Kyunki website ko dynamic banana hai. Example: Tum ek form bhar ke submit karte ho → data server pe jata hai
+        → response aata hai bina page reload ke.
+        
+        <br>
+        fetch() → hamesha ek Promise return karta hai.
+        
+        Tum directly usse use nahi kar sakte, tumhe await ya then() se handle karna padta hai
+    </p>
+    
+    <p>
+        🔹 2. JSON (JavaScript Object Notation)
+        
+        Kya hai?
+        Ek lightweight data format jo human aur machine dono ke liye easy hai.
+        
+        Kyuki aajkal mostly JSON use hota hai.
+        
+        <br>
+        <p>JSON (JavaScript Object Notation) → ek string format hota hai jo data ko store / transfer karne ke liye use hota hai.
+            
+            👉 Matlab JSON ek string hai jo object ki tarah dikhta hai.
+            Server hamesha data JSON string ke form me bhejta hai, aur browser usko JSON.parse() karke object banata hai.</p>
+            <br>
+            Example:- 
+            {
+                <br>
+                "id": 1,
+                <br>
+                "name": "Rohan"
+                <br>
+                }
+                
+            </p>
+            <p>
+                🔹 3. AJAX (Asynchronous JavaScript and XML)
+                
+                Kya hai?
+                Purana technique hai jo page ko reload kiye bina server se data exchange karne deta tha.
+                
+                Kaise?
+                Isme XMLHttpRequest object use hota tha.
+                
+                Ab kyu kam use hota hai?
+                Kyunki ab fetch aur axios jaise modern tools aa gaye hain jo zyada easy hain.
+                
+            </p>
+        <p>
+            🔹 4. XML (Extensible Markup Language)
+            
+            Kya hai?
+            Ek format jisme data ko store & transfer kiya jata tha.
+        </p>
+
+        <p><b>
+                 Flow samajh lo: <br>
+                 
+                 Pehle XML + AJAX use hota tha → thoda complex.
+                 <br>
+                 Ab JSON + Fetch use hotta hai → simple aur fast.
+                </b></p>
+                
+                <p>
+                    🔹 1. API Kya Hai?
+                    
+                    API (Application Programming Interface) ek bridge hai jo 2 systems ko baat karne deta hai.
+                    
+                    Tumhari website (frontend) → server (backend) ko data bhejti hai.
+                    
+                    Server → tumhari website ko data wapas bhejta hai.
+                    
+                    👉 Ye data mostly JSON ya kabhi XML format me hota hai.
+                    
+                    Example:
+                    
+                    Jab tum Zomato app kholte ho → API server se restaurant data laata hai.
+                    
+                    Jab tum Instagram pe photo dalte ho → API us photo ko server pe bhejti hai.
+                </p>
+            </div> 

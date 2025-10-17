@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+
+        //Index (ya key) deta hai.
+        //Agar array hai to index milenge (0, 1, 2...).
+        //Agar object hai to property names milenge.
+        //Array value lene ke liye array[index] likhna padega.
+        //Flexibility: Tum yaha pe variable ka naam apne hisaab se rakh sakte ho (obj, item, abc koi bhi).
+
+        let Array = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 15];
+        for (const key in Array) { // print array index  value
+            // console.log("key", "=", key);
+            console.log(`Array index value:-${key} Array Value ${Array[key]}`);
+
+        }
+
+        for (const key in Array) {
+            console.log(key);
+
+        }
+        for (const element of Array) {
+            console.log(element);
+
+        }
+    </script>
+</body>
+
+</html>

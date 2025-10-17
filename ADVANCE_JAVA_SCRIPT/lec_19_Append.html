@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    img{
+        width: 200px;
+        height: 200px;
+    }
+</style>
+<body>
+     <h3>Append And Prepend Property In Java Script</h3>
+
+     <div>
+        <p>Lorem ipsum dolor sit amet consectetur.</p>
+        <p>Lorem ipsum dolor sit amet consectetur.</p>
+        <p>Lorem ipsum dolor sit amet consectetur.</p>
+     </div>
+
+     <div id="div">
+        <p>div Lorem ipsum dolor sit amet consectetur.</p>
+        <p>div Lorem ipsum dolor sit amet consectetur.</p>
+        <p>div Lorem ipsum dolor sit amet consectetur.</p>
+     </div>
+
+
+      <script>
+        
+
+        let createle = document.createElement("p");
+        createle.innerHTML="<a href='https://www.youtube.com'>YouTube</a>"
+        console.log(createle);
+
+        let appen =document.querySelector("div");
+        //  appen.append(createle);
+         appen.prepend(createle);
+         console.log(appen);
+
+         let set = document.querySelector("a");
+         set.getAttribute("a");
+         console.log(set);
+         
+         set.setAttribute("target","blank");
+         
+
+         let createElement = document.createElement("div")
+         createElement.innerHTML="<img src='Git_Hub.jpeg' alt='Git_Hub' title='Git_Hub'>";
+         console.log(createElement);
+
+        
+         let before = document.querySelector("h3");
+        //  console.log(before);
+
+         before.before(createElement);
+         console.log(before);
+         
+         
+
+          
+        
+
+
+      </script>
+</body>
+</html>

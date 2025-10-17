@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2>String Method</h2>
+
+    <script>
+        let string = "Mai HuBaba Tilu B.Thech B.Thech From Kanpur. ";
+        let string1 = "Dialog By Navaj Bhai";
+        console.log(string);
+        console.log("length", string.length);
+
+        //     let slice = string.slice(0, 4); // data cut kri ne ape string ma not  change original string
+        //     console.log("slice:-",slice);
+        //     console.log(string);
+
+
+        //     let substring = string.substring(0, 4); // Negative index support नहीं करता (negative देने पर 0 मानता है)
+                                                      // अगर start > end, तो values swap कर देता है
+        //     console. log(substring);
+
+        //     let substr = string.substr(0, 4); //  same as substring but second parameter is length not end index
+        //     console.log(substr);
+
+        //     // let trimstrt = string.trimStart();
+        //     // console.log("trimstrt",trimstrt.length);
+
+        //     // let trimend = string.trimEnd();
+        //     // console.log("trimend",trimend.length);
+
+        //     let split = string.split("Mai Hu"); // data split kri ne array ape not change original string
+        //     console.log("split", split);        // like join convert string to array (, - space, etc. can be used as separator)
+        //     console.log("split", split.length);
+        //     console.log(string);
+
+
+        //    let replace = string.replace("B.Thech" ,"BCA"); //replace() सिर्फ पहला match बदलता है।
+        //     console.log("replace", replace);
+
+        //     let replaceAll = string.replaceAll("B.Thech", "BCA");//सारे matches बदलने हों तो replaceAll()
+        //     console.log("replaceAll", replaceAll);
+
+        //     let repetition = string.repeat(3);
+        //     console.log("repetition", repetition);
+
+        //     let concat = string.concat(string1);
+        //     console.log("concat:-", concat);
+
+        // let padStart = string.padStart(50, "0"); // string को 50 characters तक बढ़ा देता है, अगर कम है तो
+        // console.log("padStart", padStart, "padstrtlengxht:-", padStart.length);   //padStart() → आगे से भरना not originol
+
+        // let padEnd = string.padEnd(50, "0"); // string को 50 characters तक बढ़ा देता है, अगर कम है तो
+        // console.log("padEnd", padEnd, "padendlenght:-", padEnd.length);      //padEnd() → पीछे से भरना
+
+
+        let compny ="25";
+                                //length, jo value add krni hai vo 
+        let voice = compny.padStart(6, "0");
+        console.log(voice);
+
+
+        let rollno = "7";
+        let newroll = rollno.padStart(8,"ROLL_00");
+        console.log(newroll);
+
+         
+        let name = "PATELWEB";
+        console.log("name:-",name);
+        console.log(name.length);
+        
+
+        for (let i=0; i<=10; i++)
+    {
+        let newname = name.padEnd(10, "0");
+        console.log("newname:-",newname);
+        // console.log(newname.length);
+
+     };
+
+        
+
+
+
+        //    for (let i=0; i<=10; i++)
+        //    {
+
+        //       let newnum = name + i;
+        //         console.log(newnum);
+                
+        //    };
+
+
+    </script>
+</body>
+
+
+
+</html>

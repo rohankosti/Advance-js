@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .container {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+            width: 400px;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .form-group label {
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        .form-group input {
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        .radio-group {
+            display: flex;
+            gap: 15px;
+            margin-top: 5px;
+        }
+
+        .error {
+            color: red;
+            font-size: 13px;
+            margin-top: 5px;
+            display: none;
+            /* default hidden */
+        }
+
+        .btn {
+            width: 100%;
+            padding: 10px;
+            background: #007BFF;
+            border: none;
+            border-radius: 5px;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: #0056b3;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h2>Registration Form</h2>
+        <form id="regForm">
+            <!-- Full Name -->
+            <div class="form-group">
+                <label for="fullname">Full Name</label>
+                <input type="text" id="fullname" name="fullname" placeholder="Enter your full name">
+                <span class="error invalid">Please enter a valid name</span>
+            </div>
+
+            <!-- Email -->
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email">
+                <span class="error invalid">Please enter a valid email</span>
+            </div>
+
+            <!-- Password -->
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="Enter password">
+                <span class="error invalid">Password must be at least 6 characters</span>
+            </div>
+
+            <!--Confirm Password -->
+            <div class="form-group">
+                <label for="password">Confirm Password</label>
+                <input type="password" id="confirm_password" name="Confirm_password" placeholder="Enter password">
+                <span class="error invalid">Confirm Password must be match Password</span>
+            </div>
+
+            <!-- Mobile -->
+            <div class="form-group">
+                <label for="mobile">Mobile</label>
+                <input type="text" id="mobile" name="mobile" placeholder="Enter mobile number">
+                <span class="error invalid">Enter a valid 10-digit mobile number</span>
+            </div>
+
+            <!-- Gender -->
+            <div class="form-group">
+                <label>Gender</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="gender" value="male"> Male</label>
+                    <label><input type="radio" name="gender" value="female"> Female</label>
+                </div>
+                <span class="error invalid">Please select gender</span>
+            </div>
+
+           
+            <!-- Submit Button -->
+            <button type="submit" class="btn">Submit</button>
+        </form>
+    </div>
+        
+    <script>
+
+        const form = document.querySelector("form");
+        const fullname = document.querySelector("#fullname");
+        const email = document.querySelector("#email");
+        const password = document.querySelector("#password");
+        const confirm_password = document.querySelector("#confirm_password");
+        const mobile = document.querySelector("#mobile");
+        const error = document.querySelectorAll(".error");
+
+
+
+        form.addEventListener("submit", (e) => {
+            console.log(fullname.value);
+            e.preventDefault();
+            if (fullname.value == "") {
+                // alert("Enter Your Name");
+                error[0].style.display = "block";
+                fullname.focus();
+            }
+            else if (! email.value.includes(".com")) {
+                alert("Enter Your Email");
+                email.focus();
+            }
+            else if (password.value == "") {
+                alert("Enter Your Password");
+                password.focus();
+            }
+            else if (password.value.length <= 6) {
+                alert("Password must be at least 6 characters ")
+                password.focus();
+            }
+            else if (confirm_password.value == "") {
+                alert("Enter Confirm Password");
+                confirm_password.focus();
+            }
+            else if (confirm_password.value != password.value) {
+                alert("Confirm Password must match with Password");
+                confirm_password.focus();
+            }
+            else if (mobile.value == "" || mobile.value.length != 10) {
+                // alert("Enter your Valid Mobile Number ");
+                error[4].style.display="block";
+                mobile.focus();
+            }
+            else {
+                alert("Form Sucsessfully Submit");
+                form.submit();
+
+                   
+                window.location.href="lec_24_Loginform.html";
+            }
+
+                  localStorage.setItem("email",email.value)
+                  localStorage.setItem("password",password.value)
+                  localStorage.setItem("fullname",fullname.value)
+
+
+                //   window.open=("lec_24_Loginform.html");
+
+              
+
+                    
+        });
+
+           
+    </script>
+</body>
+
+</html>

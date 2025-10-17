@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2>Object With Array</h2>
+
+    <script>
+        let Student = 
+        [
+            { name: "Rohan", surname: "Koshti", age: 21, course: "BCA", collage: "Silver_ouk_Univercity" },
+            { name: "Mittal", surname: "Koshti", age: 22, course: "GNM", collage: "Aanad_Surigical" },
+            { name: "Devang", surname: "Koshti", age: 19, course: "IIT", collage: "Indian_Insitute_Univercity" },
+            { name: "Yash", surname: "Hedau", age: 20, course: "COPA", collage: "Indian_Insitute_Univercity" },
+            { name: "Ishna", surname: "Koshti", age: 2, course: "KG1", collage: "Anganwadi" },
+            { name: "Karan", surname: "Hedau", age: 23, course: "B.TECH", collage: "Monark_Univercity" },
+        ]
+ 
+        Student.forEach((ele)=>{
+              for (const key in ele) 
+              {  
+                  console.log(key + " => " + ele[key]);
+              };
+              console.log("    ");
+              
+        });
+    </script>
+</body>
+
+</html>

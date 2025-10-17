@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>lec_10_Filter</title>
+</head>
+<body>
+      <h2>lec_10_Filter</h2>
+
+      <!-- 
+// filter
+// Filter Method   
+// Feature	            Description
+// What it does	        Filters the array and returns items that match a condition
+// Returns	            A new array (shorter, equal, or empty)
+// Does not	Change the original array
+// Best for	Getting only matching values (e.g., even numbers, passed students) 
+-->
+
+      <script>
+    
+    //1.)
+            // let EvenNum = [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,19,20]
+
+            // let Filter_Num = EvenNum.filter((e)=>{
+            //         return e % 2==0;
+            // }) 
+            //  console.log(Filter_Num);
+             
+    //2.)
+        //   let marks =[55,60,65,66,67,70,75,79,82,85,87,90,95,99] 
+
+        // let Stud_Marks = marks.filter((ele,index)=>{
+        //         //  return ele>=65;   return ke bad ka code kabhi bhi execute nai hota
+        //          if (ele >85 && ele <=99) {
+        //               console.log(ele,"Grade A");
+                      
+        //          }
+        //     })
+        //     console.log(Stud_Marks);
+            
+
+   // 3.)        
+         let City =["AHEMDABAD","RAJKOT","DELHI","JAMNAGAR","SURAT"];
+
+            let New_City =City.filter((e)=>{
+                //    console.log(e);
+                //   return e =="JAMNAGAR" ;
+                if (e =="JAMNAGAR" ) 
+                {
+                   console.log(e);
+                   
+                }
+                else
+                {    //e ma pela ahemdabad avse condition false else ma jse 
+                    console.log("This City Are Not Listed This Array");
+                    
+                }
+                   
+            })
+             console.log(New_City);
+             
+      </script>
+</body>
+</html>
