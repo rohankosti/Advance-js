@@ -55,25 +55,25 @@ getjoke.addEventListener("click", (e) => {
 });
 
 // Promise
-//  fetch(api)// fetch retuen promise
-//   .then((res) => {
-//     // console.log("res", res);
+ fetch(api)// fetch retuen promise
+  .then((res) => {
+    // console.log("res", res);
 
-//     if (res.ok) {
-//       return res.json();
-//     }
-//   })
-//   .then((data) => {
-//     // console.log("data", data);
-//     jokeid.innerHTML = data.id;
-//     joke_punchline.innerHTML = data.punchline;
-//     setup.innerHTML = data.setup;
-//     joketype[0].innerHTML = data.type;
-//     joketype[1].innerHTML = data.type;
-//   })
-//   .catch((error) => {
-//     console.log(error);
-//     eror.style.color = "red";
-//     eror.style.display = "block";
-//     eror.innerHTML = "Some Eror !...";
-//   });
+    if (res.ok) {
+      return res.json();
+    }
+  })
+  .then((data) => {
+    // console.log("data", data);
+    jokeid.innerHTML = data.id;
+    joke_punchline.innerHTML = data.punchline;
+    setup.innerHTML = data.setup;
+    joketype[0].innerHTML = data.type;
+    joketype[1].innerHTML = data.type;
+  })
+  .catch((error) => {
+    console.log(error);
+    eror.style.color = "red";
+    eror.style.display = "block";
+    eror.innerHTML = "Some Eror !...";
+  });

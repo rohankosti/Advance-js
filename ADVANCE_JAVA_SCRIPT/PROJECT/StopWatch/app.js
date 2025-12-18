@@ -39,10 +39,10 @@ function Settime() {
   // }
   // display.textContent = `${hourtext}:${mintext}:${sectext}`;
 
-  display.textContent =
-    (hour < 10 ? "0" + hour : hour) + ":" +
-    (min < 10 ? "0" + min : min) +":" +
-    (sec < 10 ? "0" + sec : sec);
+  // display.textContent =
+  //   (hour < 10 ? "0" + hour : hour) + ":" +
+  //   (min < 10 ? "0" + min : min) +":" +
+  //   (sec < 10 ? "0" + sec : sec);
 }
 
 startBtn.addEventListener("click", () => {
