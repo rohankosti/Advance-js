@@ -17,7 +17,7 @@
         //Array value lene ke liye array[index] likhna padega.
         //Flexibility: Tum yaha pe variable ka naam apne hisaab se rakh sakte ho (obj, item, abc koi bhi).
 
-        let Array = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 15];
+        let Array = [1, 4, 5, 6, 7, 8, 9, 10, 12, 15];
         for (const key in Array) { // print array index  value
             // console.log("key", "=", key);
             console.log(`Array index value:-${key} Array Value ${Array[key]}`);
@@ -36,3 +36,20 @@
 </body>
 
 </html>
+🔹 Side-by-Side Difference (Short Table)
+| Point      | `for...in`  | `for...of`       |
+| ---------- | ----------- | ---------------- |
+| Iterate    | Keys        | Values           |
+| Best for   | Objects     | Arrays / Strings |
+| Array use  | ❌ Avoid     | ✅ Best           |
+| Object use | ✅ Best      | ❌ Not direct     |
+| Output     | Index / key | Actual value     |
+
+🧠 Simple Rule Yaad Rakh
+
+👉 Object → for...in
+👉 Array / String → for...of
+
+🔹 Interview One-Liner (Yaad rakh)
+
+for...in is used to iterate over object keys, while for...of is used to iterate over iterable values like arrays and strings.
